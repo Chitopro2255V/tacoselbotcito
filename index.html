@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tacos El Botcito | Auténtico Sabor Mexicano</title>
+  <title>Tacos El Botcito | Authentic Mexican Taqueria</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Google Fonts: Inter y Fredoka para títulos vibrantes -->
+  <!-- Google Fonts: Inter & Fredoka for vibrant headings -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,12 +34,12 @@
 </head>
 <body class="bg-crema text-carbon font-sans antialiased selection:bg-pastor selection:text-white">
 
-  <!-- Barra de Navegación -->
+  <!-- Navigation Bar -->
   <header class="sticky top-0 z-40 bg-carbon/95 backdrop-blur-md text-white border-b border-white/10 shadow-lg">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
         
-        <!-- Logo y Nombre -->
+        <!-- Logo & Brand Name -->
         <a href="#" class="flex items-center gap-3 group">
           <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-chile via-pastor to-maiz flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
             <!-- SVG Taco Icon -->
@@ -49,29 +49,29 @@
           </div>
           <div>
             <span class="font-display text-2xl tracking-tight text-white block leading-none">Tacos <span class="text-maiz">El Botcito</span></span>
-            <span class="text-[11px] uppercase tracking-widest text-pastor font-semibold">Sabor al Pastor & Carbón</span>
+            <span class="text-[11px] uppercase tracking-widest text-pastor font-semibold">Authentic Al Pastor & Grill</span>
           </div>
         </a>
 
-        <!-- Enlaces Desktop -->
+        <!-- Desktop Navigation Links -->
         <nav class="hidden md:flex items-center gap-8 font-medium text-sm">
-          <a href="#menu" class="text-gray-200 hover:text-maiz transition-colors">Nuestro Menú</a>
-          <a href="#promociones" class="text-gray-200 hover:text-maiz transition-colors">Promociones</a>
-          <a href="#ubicacion" class="text-gray-200 hover:text-maiz transition-colors">Ubicación y Horarios</a>
+          <a href="#menu" class="text-gray-200 hover:text-maiz transition-colors">Our Menu</a>
+          <a href="#promotions" class="text-gray-200 hover:text-maiz transition-colors">Promotions</a>
+          <a href="#location" class="text-gray-200 hover:text-maiz transition-colors">Location & Hours</a>
         </nav>
 
-        <!-- Botón Carrito & Menú Móvil -->
+        <!-- Cart Button & Mobile Menu Trigger -->
         <div class="flex items-center gap-3">
-          <button id="open-cart-btn" aria-label="Abrir carrito" class="relative flex items-center gap-2 bg-pastor hover:bg-chile text-white font-semibold px-4 py-2.5 rounded-2xl shadow-md transition-all active:scale-95">
+          <button id="open-cart-btn" aria-label="Open cart" class="relative flex items-center gap-2 bg-pastor hover:bg-chile text-white font-semibold px-4 py-2.5 rounded-2xl shadow-md transition-all active:scale-95">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
             </svg>
-            <span class="hidden sm:inline text-sm">Tu Orden</span>
+            <span class="hidden sm:inline text-sm">Your Order</span>
             <span id="cart-badge" class="bg-maiz text-carbon text-xs font-bold px-2 py-0.5 rounded-full">0</span>
           </button>
 
-          <!-- Botón Menú Móvil -->
-          <button id="mobile-menu-btn" aria-label="Menú principal" class="md:hidden p-2.5 rounded-xl bg-white/10 text-white hover:bg-white/20">
+          <!-- Mobile Menu Button -->
+          <button id="mobile-menu-btn" aria-label="Main menu" class="md:hidden p-2.5 rounded-xl bg-white/10 text-white hover:bg-white/20">
             <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -80,17 +80,17 @@
       </div>
     </div>
 
-    <!-- Navegación Móvil Desplegable -->
+    <!-- Collapsible Mobile Menu -->
     <div id="mobile-menu" class="hidden md:hidden bg-carbon border-t border-white/10 px-4 pt-3 pb-5 space-y-2">
-      <a href="#menu" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Nuestro Menú</a>
-      <a href="#promociones" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Promociones</a>
-      <a href="#ubicacion" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Ubicación y Horarios</a>
+      <a href="#menu" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Our Menu</a>
+      <a href="#promotions" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Promotions</a>
+      <a href="#location" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-gray-200 hover:bg-white/10 hover:text-maiz">Location & Hours</a>
     </div>
   </header>
 
-  <!-- Sección Hero -->
+  <!-- Hero Section -->
   <section class="relative bg-carbon text-white overflow-hidden">
-    <!-- Elementos decorativos de fondo -->
+    <!-- Decorative Background Glow -->
     <div class="absolute inset-0 opacity-20 pointer-events-none">
       <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-pastor blur-3xl"></div>
       <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-chile blur-3xl"></div>
@@ -99,70 +99,70 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 relative z-10">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
         
-        <!-- Texto Hero -->
+        <!-- Hero Text -->
         <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
           <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-maiz/40 text-maiz text-xs sm:text-sm font-semibold tracking-wide">
-            <span>🔥</span> Tortillas hechas a mano al momento
+            <span>🔥</span> Fresh handmade tortillas pressed to order
           </div>
           
           <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
-            El trompo más famoso y el sabor que <span class="text-transparent bg-clip-text bg-gradient-to-r from-maiz via-pastor to-chile">conquista tu antojo</span>.
+            The boldest street flavor that <span class="text-transparent bg-clip-text bg-gradient-to-r from-maiz via-pastor to-chile">hits every craving</span>.
           </h1>
           
           <p class="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-            En <strong class="text-white">Tacos El Botcito</strong> honramos la tradición taquera: carne marinada por 24 horas, cortes jugosos al carbón, piña asada dulce y nuestras salsas secretas molcajeteadas.
+            At <strong class="text-white">Tacos El Botcito</strong> we honor authentic taqueria tradition: 24-hour marinated meats carved hot off the trompo, toasted telera tortas, cheesy gringas, and house-made salsas crafted daily.
           </p>
           
           <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
             <a href="#menu" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-chile to-pastor hover:from-pastor hover:to-chile text-white font-bold text-base shadow-lg shadow-pastor/30 transition-all text-center">
-              Ver Menú Completo
+              Explore Full Menu
             </a>
             <button onclick="openCart()" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
-              <span>Pedir Ahora</span>
+              <span>Order Now</span>
               <svg class="w-5 h-5 text-maiz" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
               </svg>
             </button>
           </div>
 
-          <!-- Indicadores rápidos -->
+          <!-- Quick Highlights -->
           <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 max-w-lg mx-auto lg:mx-0">
             <div>
               <p class="font-display text-2xl sm:text-3xl text-maiz font-bold">100%</p>
-              <p class="text-xs text-gray-400">Maíz Nixtamalizado</p>
+              <p class="text-xs text-gray-400">Fresh Daily Corn</p>
             </div>
             <div>
               <p class="font-display text-2xl sm:text-3xl text-cilantro font-bold">4 Salsas</p>
-              <p class="text-xs text-gray-400">Receta de la Casa</p>
+              <p class="text-xs text-gray-400">House Recipes</p>
             </div>
             <div>
               <p class="font-display text-2xl sm:text-3xl text-pastor font-bold">25 min</p>
-              <p class="text-xs text-gray-400">Entrega Express</p>
+              <p class="text-xs text-gray-400">Fast Delivery</p>
             </div>
           </div>
         </div>
 
-        <!-- Ilustración / Tarjeta Visual Hero -->
+        <!-- Hero Visual Card -->
         <div class="lg:col-span-5 flex justify-center">
           <div class="relative w-full max-w-md bg-gradient-to-b from-white/10 to-white/5 p-6 sm:p-8 rounded-3xl border border-white/15 shadow-2xl">
             <div class="absolute -top-4 -right-4 bg-cilantro text-white text-xs font-bold px-4 py-2 rounded-2xl shadow-lg rotate-3">
-              ⭐ Favorito del Barrio
+              ⭐ Signature Favorite
             </div>
             
-            <!-- Ilustración SVG Estilizada de Orden de Tacos -->
+            <!-- Stylized SVG Taco Plate Illustration -->
             <div class="aspect-square rounded-2xl bg-gradient-to-br from-pastor/20 via-maiz/10 to-chile/20 flex flex-col items-center justify-center p-6 relative overflow-hidden">
               <svg class="w-48 h-48 sm:w-56 sm:h-56 drop-shadow-xl" viewBox="0 0 200 200" fill="none">
-                <!-- Plato -->
+                <!-- Plate -->
                 <ellipse cx="100" cy="155" rx="85" ry="22" fill="#2A2421"/>
                 <ellipse cx="100" cy="151" rx="75" ry="17" fill="#3D3531"/>
                 <!-- Taco 1 -->
                 <path d="M40 135 C40 85, 115 85, 115 135 Z" fill="#F6AE2D"/>
                 <path d="M45 132 C50 98, 105 98, 110 132" stroke="#D97706" stroke-width="3" stroke-dasharray="4 4"/>
-                <!-- Carne Pastor -->
+                <!-- Al Pastor Meat -->
                 <circle cx="65" cy="112" r="9" fill="#D92B2B"/>
                 <circle cx="80" cy="106" r="10" fill="#F26419"/>
                 <circle cx="94" cy="114" r="8" fill="#B91C1C"/>
-                <!-- Cilantro y Piña -->
+                <!-- Cilantro & Pineapple -->
                 <circle cx="72" cy="102" r="4" fill="#2A9D8F"/>
                 <circle cx="88" cy="101" r="4" fill="#2A9D8F"/>
                 <polygon points="78,92 84,98 74,99" fill="#FDE047"/>
@@ -173,24 +173,24 @@
                 <circle cx="139" cy="121" r="8" fill="#B91C1C"/>
                 <circle cx="118" cy="109" r="4" fill="#2A9D8F"/>
                 <circle cx="132" cy="108" r="4" fill="#2A9D8F"/>
-                <!-- Limón -->
+                <!-- Lime -->
                 <path d="M142 145 A14 14 0 0 1 168 145 Z" fill="#10B981"/>
                 <path d="M145 145 A11 11 0 0 1 165 145 Z" fill="#A7F3D0"/>
               </svg>
               
               <div class="text-center mt-2">
-                <h3 class="font-display text-xl text-white">Orden Especial El Botcito</h3>
-                <p class="text-xs text-gray-300 mt-1">5 Tacos al Pastor con piña, cilantro, cebolla y doble tortilla</p>
+                <h3 class="font-display text-xl text-white">Signature Gringas</h3>
+                <p class="text-xs text-gray-300 mt-1">Melted Oaxaca cheese, roasted pineapple & marinated al pastor in grilled flour tortillas</p>
               </div>
             </div>
 
             <div class="mt-5 flex items-center justify-between">
               <div>
-                <span class="text-xs text-gray-400 block">Precio Especial</span>
-                <span class="font-display text-2xl text-maiz font-bold">$95 MXN</span>
+                <span class="text-xs text-gray-400 block">Signature Price</span>
+                <span class="font-display text-2xl text-maiz font-bold">$15 USD</span>
               </div>
               <button onclick="quickAddHero()" class="px-5 py-3 rounded-xl bg-cilantro hover:bg-emerald-600 text-white font-semibold text-sm transition-all active:scale-95 shadow-md">
-                + Agregar al Pedido
+                + Add to Order
               </button>
             </div>
           </div>
@@ -200,15 +200,15 @@
     </div>
   </section>
 
-  <!-- Sección de Promociones Especiales -->
-  <section id="promociones" class="py-14 bg-white border-b border-orange-100">
+  <!-- Special Promotions Section -->
+  <section id="promotions" class="py-14 bg-white border-b border-orange-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
         <div>
-          <span class="text-chile font-bold text-xs uppercase tracking-widest">Para compartir o devorar</span>
-          <h2 class="font-display text-3xl sm:text-4xl text-carbon mt-1">Promociones de la Casa</h2>
+          <span class="text-chile font-bold text-xs uppercase tracking-widest">Share or devour solo</span>
+          <h2 class="font-display text-3xl sm:text-4xl text-carbon mt-1">House Specials & Combos</h2>
         </div>
-        <p class="text-gray-600 text-sm max-w-md">Aprovecha nuestros paquetes especiales diseñados para que nadie se quede con hambre.</p>
+        <p class="text-gray-600 text-sm max-w-md">Save big with our curated combo boxes designed to bring the full taqueria feast straight to your table.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -216,14 +216,14 @@
         <div class="rounded-3xl bg-gradient-to-br from-chile to-pastor text-white p-6 sm:p-7 shadow-lg relative overflow-hidden flex flex-col justify-between">
           <div class="absolute -right-6 -bottom-6 text-8xl opacity-15 select-none">🌮</div>
           <div>
-            <span class="inline-block bg-maiz text-carbon text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Todos los Martes</span>
-            <h3 class="font-display text-2xl mb-2">Martes de 2x1 en Pastor</h3>
-            <p class="text-white/90 text-sm leading-relaxed mb-6">Pide 5 tacos al pastor y llévate 10 recién bajados del trompo con su piña asada.</p>
+            <span class="inline-block bg-maiz text-carbon text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Taco Tuesday Deal</span>
+            <h3 class="font-display text-2xl mb-2">Double Tacos Box</h3>
+            <p class="text-white/90 text-sm leading-relaxed mb-6">Two full orders of our signature Tacos served with lime wedges, radishes, and your choice of house salsa.</p>
           </div>
           <div class="flex items-center justify-between pt-4 border-t border-white/20">
-            <span class="font-display text-2xl font-bold">$110 MXN</span>
-            <button onclick="addItemToCart('promo-martes')" class="bg-carbon hover:bg-black text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95">
-              Agregar Promo
+            <span class="font-display text-2xl font-bold">$18 USD</span>
+            <button onclick="addItemToCart('promo-tuesday')" class="bg-carbon hover:bg-black text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95">
+              Add Special
             </button>
           </div>
         </div>
@@ -232,14 +232,14 @@
         <div class="rounded-3xl bg-carbon text-white p-6 sm:p-7 shadow-lg relative overflow-hidden flex flex-col justify-between border border-maiz/30">
           <div class="absolute -right-6 -bottom-6 text-8xl opacity-15 select-none">🔥</div>
           <div>
-            <span class="inline-block bg-cilantro text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Más Vendido</span>
-            <h3 class="font-display text-2xl text-maiz mb-2">Combo El Botcito</h3>
-            <p class="text-gray-300 text-sm leading-relaxed mb-6">3 Tacos a elegir + 1 Gringa de Pastor + 1 Agua Fresca de Horchata o Jamaica (500 ml).</p>
+            <span class="inline-block bg-cilantro text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Best Seller</span>
+            <h3 class="font-display text-2xl text-maiz mb-2">El Botcito Combo</h3>
+            <p class="text-gray-300 text-sm leading-relaxed mb-6">1 Signature Gringas + 1 Order of Tacos + 1 Refreshing Agua Fresca (Horchata or Jamaica).</p>
           </div>
           <div class="flex items-center justify-between pt-4 border-t border-white/15">
-            <span class="font-display text-2xl font-bold text-maiz">$135 MXN</span>
+            <span class="font-display text-2xl font-bold text-maiz">$26 USD</span>
             <button onclick="addItemToCart('promo-combo')" class="bg-pastor hover:bg-chile text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95">
-              Agregar Combo
+              Add Combo
             </button>
           </div>
         </div>
@@ -248,14 +248,14 @@
         <div class="rounded-3xl bg-crema border-2 border-maiz/60 text-carbon p-6 sm:p-7 shadow-sm relative overflow-hidden flex flex-col justify-between">
           <div class="absolute -right-6 -bottom-6 text-8xl opacity-15 select-none">🧀</div>
           <div>
-            <span class="inline-block bg-pastor text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Para Compartir</span>
-            <h3 class="font-display text-2xl mb-2">Paquete Taquero Familiar</h3>
-            <p class="text-gray-600 text-sm leading-relaxed mb-6">15 Tacos surtidos (Pastor, Asada y Suadero) + 2 Volcanes + 1 Litro de Agua Fresca.</p>
+            <span class="inline-block bg-pastor text-white text-xs font-extrabold px-3 py-1 rounded-full uppercase mb-4">Family Feast</span>
+            <h3 class="font-display text-2xl mb-2">Fiesta Family Pack</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-6">2 Orders of Tacos + 1 Gringas + 1 Torta + Guacamole & Chips + 2 Churros Orders.</p>
           </div>
           <div class="flex items-center justify-between pt-4 border-t border-orange-200">
-            <span class="font-display text-2xl font-bold text-chile">$320 MXN</span>
-            <button onclick="addItemToCart('promo-familiar')" class="bg-chile hover:bg-pastor text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95">
-              Agregar Paquete
+            <span class="font-display text-2xl font-bold text-chile">$58 USD</span>
+            <button onclick="addItemToCart('promo-family')" class="bg-chile hover:bg-pastor text-white text-xs font-bold px-4 py-2.5 rounded-xl transition-all active:scale-95">
+              Add Pack
             </button>
           </div>
         </div>
@@ -263,57 +263,60 @@
     </div>
   </section>
 
-  <!-- Sección del Menú Interactivo -->
+  <!-- Interactive Filterable Menu Section -->
   <section id="menu" class="py-16 sm:py-20">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <!-- Encabezado Menú -->
+      <!-- Menu Heading -->
       <div class="text-center max-w-2xl mx-auto mb-10">
-        <span class="text-pastor font-bold text-xs uppercase tracking-widest">Directo del comal y el trompo</span>
-        <h2 class="font-display text-3xl sm:text-5xl text-carbon mt-1">Nuestro Menú</h2>
-        <p class="text-gray-600 text-sm sm:text-base mt-3">Selecciona tus favoritos, personaliza tu salsa en el carrito y disfruta del auténtico sabor mexicano.</p>
+        <span class="text-pastor font-bold text-xs uppercase tracking-widest">Straight from the grill & trompo</span>
+        <h2 class="font-display text-3xl sm:text-5xl text-carbon mt-1">Our Menu</h2>
+        <p class="text-gray-600 text-sm sm:text-base mt-3">Pick your favorites, choose your salsa heat level in the cart, and enjoy authentic Mexican street food.</p>
       </div>
 
-      <!-- Filtros de Categoría -->
+      <!-- Category Filters -->
       <div id="category-filters" class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10">
-        <button data-category="todos" class="filter-btn active px-5 py-2.5 rounded-2xl text-sm font-bold bg-carbon text-white shadow-md transition-all">
-          Todos
+        <button data-category="all" class="filter-btn active px-5 py-2.5 rounded-2xl text-sm font-bold bg-carbon text-white shadow-md transition-all">
+          All Items
         </button>
-        <button data-category="tacos" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
-          🌮 Tacos Tradicionales
+        <button data-category="tacos-mains" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
+          🌮 Tacos & Mains
         </button>
-        <button data-category="especialidades" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
-          🧀 Especialidades
+        <button data-category="specialties" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
+          🧀 Specialties
         </button>
-        <button data-category="bebidas" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
-          🥤 Bebidas Frescas
+        <button data-category="sides" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
+          🥑 Sides
         </button>
-        <button data-category="postres" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
-          🍮 Postres
+        <button data-category="drinks" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
+          🥤 Drinks
+        </button>
+        <button data-category="desserts" class="filter-btn px-5 py-2.5 rounded-2xl text-sm font-semibold bg-white text-gray-700 hover:bg-orange-100 border border-gray-200 transition-all">
+          🍮 Desserts
         </button>
       </div>
 
-      <!-- Grid de Platillos -->
+      <!-- Menu Cards Grid -->
       <div id="menu-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Renderizado dinámicamente mediante JS -->
+        <!-- Rendered dynamically via JS -->
       </div>
     </div>
   </section>
 
-  <!-- Sección Ubicación, Horarios y Contacto -->
-  <section id="ubicacion" class="py-16 bg-carbon text-white">
+  <!-- Location, Hours & Contact Section -->
+  <section id="location" class="py-16 bg-carbon text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
         
         <div class="lg:col-span-6 space-y-6">
-          <span class="text-maiz font-bold text-xs uppercase tracking-widest">Visítanos o pide a domicilio</span>
-          <h2 class="font-display text-3xl sm:text-4xl">¿Dónde está el sabor?</h2>
+          <span class="text-maiz font-bold text-xs uppercase tracking-widest">Visit us or order delivery</span>
+          <h2 class="font-display text-3xl sm:text-4xl">Where to find the flavor</h2>
           <p class="text-gray-300 text-sm sm:text-base leading-relaxed">
-            Te esperamos con el trompo bien dorado, mesas al aire libre y el mejor ambiente familiar. También contamos con servicio para llevar y reparto local.
+            Stop by for sizzling tacos fresh off the grill, open-air patio seating, and welcoming family vibes. Takeout and local delivery are available every day.
           </p>
 
           <div class="space-y-4 pt-2">
-            <!-- Dirección -->
+            <!-- Address -->
             <div class="flex items-start gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
               <div class="w-10 h-10 rounded-xl bg-chile/20 text-chile flex items-center justify-center shrink-0 mt-0.5">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -322,12 +325,12 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-bold text-white text-base">Sucursal Matriz</h4>
-                <p class="text-gray-300 text-sm mt-0.5">Av. Insurgentes Sur #482, Col. Roma Sur, CDMX (Esquina con Calle Maíz)</p>
+                <h4 class="font-bold text-white text-base">Main Location</h4>
+                <p class="text-gray-300 text-sm mt-0.5">1482 Sunset Blvd, Los Angeles, CA 90026 (Corner of Maize St.)</p>
               </div>
             </div>
 
-            <!-- Horarios -->
+            <!-- Hours -->
             <div class="flex items-start gap-4 p-4 rounded-2xl bg-white/5 border border-white/10">
               <div class="w-10 h-10 rounded-xl bg-maiz/20 text-maiz flex items-center justify-center shrink-0 mt-0.5">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -335,51 +338,51 @@
                 </svg>
               </div>
               <div>
-                <h4 class="font-bold text-white text-base">Horarios de Atención</h4>
-                <p class="text-gray-300 text-sm mt-0.5">Lunes a Jueves: 1:00 PM – 11:30 PM</p>
-                <p class="text-gray-300 text-sm">Viernes y Sábado: 1:00 PM – 2:30 AM</p>
-                <p class="text-gray-300 text-sm">Domingo: 1:00 PM – 10:30 PM</p>
+                <h4 class="font-bold text-white text-base">Opening Hours</h4>
+                <p class="text-gray-300 text-sm mt-0.5">Monday – Thursday: 11:30 AM – 10:30 PM</p>
+                <p class="text-gray-300 text-sm">Friday – Saturday: 11:30 AM – 1:30 AM</p>
+                <p class="text-gray-300 text-sm">Sunday: 12:00 PM – 9:30 PM</p>
               </div>
             </div>
 
-            <!-- Contacto / WhatsApp -->
+            <!-- Contact / WhatsApp -->
             <div class="flex flex-col sm:flex-row gap-3 pt-2">
-              <a href="https://wa.me/525512345678?text=Hola%20Tacos%20El%20Botcito,%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-cilantro hover:bg-emerald-600 text-white font-bold py-3.5 px-6 rounded-2xl transition-all shadow-lg">
-                <span>💬 Pedir por WhatsApp</span>
+              <a href="https://wa.me/12135550198?text=Hi%20Tacos%20El%20Botcito,%20I'd%20like%20to%20place%20an%20order" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-cilantro hover:bg-emerald-600 text-white font-bold py-3.5 px-6 rounded-2xl transition-all shadow-lg">
+                <span>💬 Order via WhatsApp</span>
               </a>
-              <a href="tel:+525512345678" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold py-3.5 px-6 rounded-2xl transition-all">
-                <span>📞 55 1234 5678</span>
+              <a href="tel:+12135550198" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold py-3.5 px-6 rounded-2xl transition-all">
+                <span>📞 (213) 555-0198</span>
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Mapa Ilustrativo Interactivo -->
+        <!-- Illustrative Map Card -->
         <div class="lg:col-span-6">
           <div class="rounded-3xl overflow-hidden border border-white/15 bg-gradient-to-br from-[#25201D] to-[#1A1614] p-6 sm:p-8 shadow-2xl">
             <div class="aspect-video rounded-2xl bg-[#2E2824] relative overflow-hidden flex items-center justify-center border border-white/10">
-              <!-- Cuadrícula estilo mapa urbano -->
+              <!-- Urban map grid -->
               <svg class="absolute inset-0 w-full h-full opacity-30" viewBox="0 0 400 240" fill="none">
                 <path d="M0 60 H400 M0 120 H400 M0 180 H400 M80 0 V240 M200 0 V240 M320 0 V240" stroke="#F6AE2D" stroke-width="2"/>
                 <path d="M0 120 L400 60" stroke="#F26419" stroke-width="6"/>
                 <circle cx="200" cy="90" r="28" fill="#D92B2B" fill-opacity="0.3"/>
               </svg>
               
-              <!-- Pin Central -->
+              <!-- Center Pin -->
               <div class="relative z-10 flex flex-col items-center text-center px-4">
                 <div class="w-14 h-14 rounded-full bg-chile text-white flex items-center justify-center shadow-lg shadow-chile/50 animate-bounce">
                   <span class="text-2xl">🌮</span>
                 </div>
                 <div class="mt-3 bg-carbon/90 backdrop-blur-md px-4 py-2 rounded-xl border border-maiz/40">
                   <p class="font-display text-sm text-maiz">Tacos El Botcito</p>
-                  <p class="text-xs text-gray-300">Av. Insurgentes Sur #482</p>
+                  <p class="text-xs text-gray-300">1482 Sunset Blvd, LA</p>
                 </div>
               </div>
             </div>
 
             <div class="mt-5 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-400">
-              <span>🛵 Zona de reparto: Roma, Condesa, Del Valle y Narvarte</span>
-              <span class="text-cilantro font-semibold">● Abierto ahora</span>
+              <span>🛵 Delivery Zone: Echo Park, Silver Lake, Downtown & Koreatown</span>
+              <span class="text-cilantro font-semibold">● Open now</span>
             </div>
           </div>
         </div>
@@ -393,87 +396,86 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
       <div class="flex items-center gap-2">
         <span class="font-display text-lg text-white">Tacos <span class="text-maiz">El Botcito</span></span>
-        <span>• Todos los derechos reservados © 2026</span>
+        <span>• All rights reserved © 2026</span>
       </div>
       <div class="flex items-center gap-6">
-        <a href="#menu" class="hover:text-white transition-colors">Menú</a>
-        <a href="#promociones" class="hover:text-white transition-colors">Promociones</a>
-        <a href="#ubicacion" class="hover:text-white transition-colors">Contacto</a>
+        <a href="#menu" class="hover:text-white transition-colors">Menu</a>
+        <a href="#promotions" class="hover:text-white transition-colors">Promotions</a>
+        <a href="#location" class="hover:text-white transition-colors">Contact</a>
       </div>
     </div>
   </footer>
 
-  <!-- Panel Lateral de Carrito de Compras (Drawer) -->
+  <!-- Slide-out Shopping Cart Drawer -->
   <div id="cart-drawer" class="fixed inset-0 z-50 hidden">
     <!-- Backdrop -->
     <div id="cart-backdrop" class="fixed inset-0 bg-black/60 backdrop-blur-sm transition-opacity"></div>
 
-    <!-- Contenido Lateral -->
+    <!-- Drawer Content -->
     <div class="fixed inset-y-0 right-0 max-w-full flex pl-10">
       <div class="w-screen max-w-md bg-white text-carbon shadow-2xl flex flex-col h-full">
         
-        <!-- Header del Carrito -->
+        <!-- Cart Header -->
         <div class="px-6 py-5 bg-carbon text-white flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <span class="text-2xl">🌮</span>
             <div>
-              <h3 class="font-display text-xl leading-none">Tu Pedido</h3>
+              <h3 class="font-display text-xl leading-none">Your Order</h3>
               <span class="text-xs text-maiz">Tacos El Botcito</span>
             </div>
           </div>
-          <button id="close-cart-btn" aria-label="Cerrar carrito" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors">
+          <button id="close-cart-btn" aria-label="Close cart" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
             </svg>
           </button>
         </div>
 
-        <!-- Lista de Productos en el Carrito -->
+        <!-- Cart Items List -->
         <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
-          <!-- Renderizado dinámico -->
+          <!-- Rendered dynamically -->
         </div>
 
-        <!-- Selector de Salsa y Resumen de Pago -->
+        <!-- Salsa Selection & Order Summary -->
         <div id="cart-footer" class="border-t border-gray-200 bg-crema p-6 space-y-4">
           
-          <!-- Selección de Salsa -->
+          <!-- Salsa Selector -->
           <div>
             <label for="salsa-select" class="block text-xs font-bold uppercase tracking-wider text-gray-700 mb-1.5">
-              🌶️ Elige tu salsa para la orden:
+              🌶️ Choose your salsa:
             </label>
             <select id="salsa-select" class="w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2.5 text-sm font-medium text-carbon focus:outline-none focus:ring-2 focus:ring-pastor">
-              <option value="Salsa Verde Cruda (Pica rico)">🟢 Salsa Verde Cruda (Pica rico)</option>
-              <option value="Salsa Roja de Árbol (Brava)">🔴 Salsa Roja de Árbol (Brava)</option>
-              <option value="Salsa Habanero con Piña (Extra Picante)">🟠 Habanero con Piña (Extra Picante)</option>
-              <option value="Surtida (Verde y Roja aparte)">🌶️ Surtida (Verde y Roja aparte)</option>
-              <option value="Sin Salsa">⚪ Sin Salsa</option>
+              <option value="Mild Green">🟢 Mild Green</option>
+              <option value="Roasted Red">🔴 Roasted Red</option>
+              <option value="Spicy Habanero">🟠 Spicy Habanero</option>
+              <option value="No Salsa">⚪ No Salsa</option>
             </select>
           </div>
 
-          <!-- Nota o Nombre del Cliente -->
+          <!-- Customer Name Input -->
           <div>
-            <input id="customer-name" type="text" placeholder="Tu nombre para la orden (ej. Carlos)" class="w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2.5 text-sm text-carbon focus:outline-none focus:ring-2 focus:ring-pastor" />
+            <input id="customer-name" type="text" placeholder="Your name for the order (e.g., Alex)" class="w-full rounded-xl border border-gray-300 bg-white px-3.5 py-2.5 text-sm text-carbon focus:outline-none focus:ring-2 focus:ring-pastor" />
           </div>
 
-          <!-- Totales -->
+          <!-- Totals -->
           <div class="space-y-1.5 pt-2 border-t border-gray-200 text-sm">
             <div class="flex justify-between text-gray-600">
               <span>Subtotal</span>
-              <span id="cart-subtotal">$0 MXN</span>
+              <span id="cart-subtotal">$0.00 USD</span>
             </div>
             <div class="flex justify-between text-gray-600">
-              <span>Envío / Empaque</span>
-              <span class="text-cilantro font-semibold">¡Gratis!</span>
+              <span>Delivery / Packaging</span>
+              <span class="text-cilantro font-semibold">Free!</span>
             </div>
             <div class="flex justify-between text-lg font-display font-bold text-carbon pt-1">
-              <span>Total a Pagar</span>
-              <span id="cart-total" class="text-chile">$0 MXN</span>
+              <span>Total Due</span>
+              <span id="cart-total" class="text-chile">$0.00 USD</span>
             </div>
           </div>
 
-          <!-- Botón Confirmar Pedido -->
+          <!-- Confirm Order Button -->
           <button id="checkout-btn" class="w-full py-3.5 px-6 rounded-2xl bg-gradient-to-r from-chile to-pastor hover:from-pastor hover:to-chile text-white font-bold text-base shadow-lg transition-all active:scale-95 disabled:opacity-50 disabled:cursor-not-allowed">
-            Confirmar Pedido Ahora
+            Confirm Order
           </button>
         </div>
 
@@ -481,184 +483,154 @@
     </div>
   </div>
 
-  <!-- Modal de Confirmación de Pedido -->
+  <!-- Order Confirmation Modal -->
   <div id="order-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/70 backdrop-blur-sm">
     <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 text-center shadow-2xl transform transition-all">
       <div class="w-16 h-16 rounded-full bg-cilantro/15 text-cilantro flex items-center justify-center mx-auto mb-4 text-3xl">
         ✅
       </div>
-      <h3 class="font-display text-2xl sm:text-3xl text-carbon">¡Orden Recibida!</h3>
+      <h3 class="font-display text-2xl sm:text-3xl text-carbon">Order Confirmed!</h3>
       <p class="text-gray-600 text-sm mt-2">
-        Gracias <strong id="modal-customer-name" class="text-carbon">Amigo Taquero</strong>, ya pusimos tus tacos al comal.
+        Thank you <strong id="modal-customer-name" class="text-carbon">Taco Lover</strong>, your food is sizzling on the grill now.
       </p>
 
       <div id="modal-summary" class="my-5 p-4 rounded-2xl bg-crema border border-orange-200 text-left text-xs sm:text-sm space-y-2 max-h-48 overflow-y-auto">
-        <!-- Detalle de orden -->
+        <!-- Order Details -->
       </div>
 
       <div class="flex items-center justify-between text-sm font-bold text-carbon px-2 mb-6">
-        <span>Total pagado:</span>
-        <span id="modal-total" class="font-display text-xl text-chile">$0 MXN</span>
+        <span>Total paid:</span>
+        <span id="modal-total" class="font-display text-xl text-chile">$0.00 USD</span>
       </div>
 
       <button id="close-modal-btn" class="w-full py-3.5 rounded-2xl bg-carbon hover:bg-black text-white font-bold text-sm transition-all">
-        ¡Listo, a esperar mis tacos!
+        Awesome, can't wait!
       </button>
     </div>
   </div>
 
-  <!-- Notificación Toast Flotante -->
+  <!-- Floating Toast Notification -->
   <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 translate-y-4">
     <div class="bg-carbon text-white px-5 py-3 rounded-2xl shadow-xl border border-maiz/40 flex items-center gap-2.5 text-sm font-medium">
       <span class="text-maiz">🌮</span>
-      <span id="toast-message">Agregado al carrito</span>
+      <span id="toast-message">Added to cart</span>
     </div>
   </div>
 
-  <!-- Lógica de la Aplicación -->
+  <!-- Application Logic -->
   <script>
-    // Catálogo de productos de Tacos El Botcito
+    // Format helper for USD currency
+    function formatUSD(amount) {
+      return `$${amount.toFixed(2)} USD`;
+    }
+
+    // Complete Menu Catalog in English & USD
+    // Includes the exact three signature products requested: Gringas ($15), Tacos ($10), Torta ($15)
     const menuItems = [
-      // Tacos Tradicionales
+      // Tacos & Mains
       {
-        id: 'taco-pastor',
-        name: 'Taco al Pastor',
-        category: 'tacos',
-        price: 22,
-        badge: 'Clásico',
+        id: 'sig-tacos',
+        name: 'Tacos',
+        category: 'tacos-mains',
+        price: 10,
+        badge: 'Signature • Available',
         emoji: '🌮',
-        description: 'Carne de cerdo adobada con receta secreta, cortada del trompo con piña asada, cilantro y cebolla.'
+        description: 'Authentic street-style tacos packed with seasoned meat, fresh cilantro, diced onions, roasted pineapple, and lime on warm corn tortillas.'
       },
       {
-        id: 'taco-asada',
-        name: 'Taco de Carne Asada',
-        category: 'tacos',
-        price: 28,
-        badge: 'Al Carbón',
-        emoji: '🥩',
-        description: 'Suave arrachera y diezmillo asados al carbón en tortilla de maíz recién hecha.'
+        id: 'sig-torta',
+        name: 'Torta',
+        category: 'tacos-mains',
+        price: 15,
+        badge: 'Signature • Available',
+        emoji: '🥪',
+        description: 'Hearty toasted telera roll stacked with juicy grilled meat, refried beans, melted Oaxaca cheese, crisp lettuce, avocado, and pickled jalapeños.'
       },
       {
-        id: 'taco-suadero',
-        name: 'Taco de Suadero',
-        category: 'tacos',
-        price: 25,
-        badge: 'Jugoso',
-        emoji: '🍖',
-        description: 'Confitado lentamente hasta quedar doradito por fuera y súper suave por dentro.'
-      },
-      {
-        id: 'taco-campechano',
-        name: 'Taco Campechano',
-        category: 'tacos',
-        price: 30,
-        badge: 'Favorito',
-        emoji: '🔥',
-        description: 'La combinación perfecta de carne asada, longaniza artesanal y chicharrón crujiente.'
-      },
-      {
-        id: 'taco-birria',
-        name: 'Taco de Birria de Res',
-        category: 'tacos',
-        price: 32,
-        badge: 'Estilo Jalisco',
-        emoji: '🍲',
-        description: 'Carne de res braseada en adobo de chiles secos, servida con cebolla, cilantro y limón.'
+        id: 'main-burrito',
+        name: 'Loaded Street Burrito',
+        category: 'tacos-mains',
+        price: 13,
+        badge: 'Filling Classic',
+        emoji: '🌯',
+        description: 'Warm giant flour tortilla stuffed with grilled carne asada or al pastor, Mexican rice, black beans, sour cream, cheese, and pico de gallo.'
       },
 
-      // Especialidades
+      // Specialties
       {
-        id: 'esp-gringa',
-        name: 'Gringa de Pastor',
-        category: 'especialidades',
-        price: 65,
-        badge: 'Queso Fundido',
+        id: 'sig-gringas',
+        name: 'Gringas',
+        category: 'specialties',
+        price: 15,
+        badge: 'Signature • Available',
         emoji: '🧀',
-        description: 'Dos tortillas de harina rellenas de abundante queso Oaxaca derretido, carne al pastor y piña.'
+        description: 'Two grilled flour tortillas generously filled with melted Oaxaca cheese, tender marinated al pastor pork, and sweet charred pineapple.'
       },
       {
-        id: 'esp-volcan',
-        name: 'Volcán El Botcito (2 pzas)',
-        category: 'especialidades',
-        price: 68,
-        badge: 'Crujiente',
-        emoji: '🌋',
-        description: 'Tostadas de maíz al carbón con costra de queso gratinado, carne asada o pastor y aguacate.'
-      },
-      {
-        id: 'esp-quesabirria',
-        name: 'Orden de Quesabirrias (3 pzas)',
-        category: 'especialidades',
-        price: 115,
-        badge: 'Incluye Consomé',
-        emoji: ' dipping',
-        customIcon: '🌮',
-        description: 'Tres tacos dorados en grasa de birria con queso fundido, acompañados de su taza de consomé caliente.'
+        id: 'spec-quesadilla',
+        name: 'Artisan Quesadilla',
+        category: 'specialties',
+        price: 12,
+        badge: 'Extra Cheesy',
+        emoji: '🫓',
+        description: 'Crisp griddled tortilla overflowing with gooey Chihuahua cheese and your choice of seasoned protein, served with crema and salsa.'
       },
 
-      // Bebidas
+      // Sides
       {
-        id: 'beb-horchata',
-        name: 'Agua de Horchata Cremosa (500 ml)',
-        category: 'bebidas',
-        price: 35,
-        badge: 'Natural',
-        emoji: '🥛',
-        description: 'Preparada diariamente con arroz, canela de Ceilán, vainilla natural y un toque de leche condensada.'
+        id: 'side-guac',
+        name: 'Guacamole & Chips',
+        category: 'sides',
+        price: 8,
+        badge: 'Freshly Mashed',
+        emoji: '🥑',
+        description: 'Hand-mashed Hass avocados blended with lime juice, cilantro, jalapeño, and sea salt. Served with warm house-fried tortilla chips.'
       },
+
+      // Drinks
       {
-        id: 'beb-jamaica',
-        name: 'Agua de Jamaica con Guayaba (500 ml)',
-        category: 'bebidas',
-        price: 35,
-        badge: 'Refrescante',
+        id: 'drink-aguafresca',
+        name: 'Agua Fresca',
+        category: 'drinks',
+        price: 4,
+        badge: 'Refreshing',
         emoji: '🌺',
-        description: 'Infusión concentrada de flor de jamaica mexicana con un toque dulce de guayaba fresca.'
+        description: 'House-brewed chilled fruit drinks crafted daily—choose between hibiscus Jamaica, tangy tamarind, or fresh lime-chia.'
       },
       {
-        id: 'beb-refresco',
-        name: 'Refresco de Vidrio (355 ml)',
-        category: 'bebidas',
-        price: 30,
-        badge: 'Bien Frío',
-        emoji: '🥤',
-        description: 'Coca-Cola, Boing de Mango o Guayaba, o Mundet bien fríos para acompañar tus tacos.'
+        id: 'drink-horchata',
+        name: 'Horchata',
+        category: 'drinks',
+        price: 4.5,
+        badge: 'Fan Favorite',
+        emoji: '🥛',
+        description: 'Creamy traditional rice drink infused with Ceylon cinnamon, vanilla bean, and a touch of sweet condensed milk served over ice.'
       },
 
-      // Postres
+      // Desserts
       {
-        id: 'pos-flan',
-        name: 'Flan Napolitano de la Abuela',
-        category: 'postres',
-        price: 48,
-        badge: 'Casero',
-        emoji: '🍮',
-        description: 'Textura ultra cremosa con queso crema y baño de caramelo dorado artesanal.'
-      },
-      {
-        id: 'pos-churros',
-        name: 'Churros Rellenos de Cajeta (3 pzas)',
-        category: 'postres',
-        price: 52,
-        badge: 'Recién Hechos',
+        id: 'dessert-churros',
+        name: 'Churros',
+        category: 'desserts',
+        price: 6,
+        badge: 'Served Warm',
         emoji: '🥨',
-        description: 'Espolvoreados con azúcar y canela, rellenos de cajeta de Celaya calientita.'
+        description: 'Golden crispy cinnamon-sugar churros freshly fried to order and paired with rich warm dulce de leche dipping sauce.'
       }
     ];
 
-    // Productos promocionales ocultos del menú regular pero agregables al carrito
+    // Special Combo Packs
     const promoItems = [
-      { id: 'promo-martes', name: 'Promo Martes 2x1 Pastor (10 tacos)', price: 110 },
-      { id: 'promo-combo', name: 'Combo El Botcito (3 Tacos + Gringa + Agua)', price: 135 },
-      { id: 'promo-familiar', name: 'Paquete Taquero Familiar (15 Tacos + 2 Volcanes + 1L Agua)', price: 320 },
-      { id: 'hero-orden', name: 'Orden Especial El Botcito (5 Pastor)', price: 95 }
+      { id: 'promo-tuesday', name: 'Double Tacos Box (2 Orders of Tacos)', price: 18 },
+      { id: 'promo-combo', name: 'El Botcito Combo (Gringas + Tacos + Agua Fresca)', price: 26 },
+      { id: 'promo-family', name: 'Fiesta Family Pack (2 Tacos + Gringas + Torta + Guac + 2 Churros)', price: 58 }
     ];
 
-    // Estado del carrito
+    // Cart State
     let cart = [];
-    let currentFilter = 'todos';
+    let currentFilter = 'all';
 
-    // Elementos del DOM
+    // DOM Elements
     const menuGrid = document.getElementById('menu-grid');
     const filterBtns = document.querySelectorAll('.filter-btn');
     const cartDrawer = document.getElementById('cart-drawer');
@@ -677,9 +649,9 @@
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
 
-    // Renderizar tarjetas del menú según categoría
-    function renderMenu(category = 'todos') {
-      const filtered = category === 'todos' 
+    // Render Menu Cards based on active category
+    function renderMenu(category = 'all') {
+      const filtered = category === 'all' 
         ? menuItems 
         : menuItems.filter(item => item.category === category);
 
@@ -688,7 +660,7 @@
           <div>
             <div class="flex items-start justify-between gap-3 mb-4">
               <div class="w-14 h-14 rounded-2xl bg-crema border border-orange-200/70 flex items-center justify-center text-3xl group-hover:scale-110 transition-transform">
-                ${item.customIcon || item.emoji}
+                ${item.emoji}
               </div>
               <span class="px-3 py-1 rounded-full text-xs font-bold bg-orange-100 text-pastor">
                 ${item.badge}
@@ -705,18 +677,18 @@
 
           <div class="flex items-center justify-between pt-5 mt-5 border-t border-gray-100">
             <div>
-              <span class="text-xs text-gray-400 block">Precio</span>
-              <span class="font-display text-2xl font-bold text-carbon">$${item.price} <span class="text-xs font-sans font-normal text-gray-500">MXN</span></span>
+              <span class="text-xs text-gray-400 block">Price</span>
+              <span class="font-display text-2xl font-bold text-carbon">$${Number.isInteger(item.price) ? item.price : item.price.toFixed(2)} <span class="text-xs font-sans font-normal text-gray-500">USD</span></span>
             </div>
             <button onclick="addItemToCart('${item.id}')" class="px-4 py-2.5 rounded-xl bg-carbon hover:bg-pastor text-white text-sm font-semibold transition-all active:scale-95 flex items-center gap-1.5 shadow-sm">
-              <span>+ Agregar</span>
+              <span>+ Add</span>
             </button>
           </div>
         </div>
       `).join('');
     }
 
-    // Mostrar notificación Toast
+    // Floating Toast Notification
     let toastTimeout;
     function showToast(message) {
       const toast = document.getElementById('toast');
@@ -733,7 +705,7 @@
       }, 2400);
     }
 
-    // Agregar ítem al carrito
+    // Add item to Cart
     function addItemToCart(itemId) {
       const product = menuItems.find(i => i.id === itemId) || promoItems.find(p => p.id === itemId);
       if (!product) return;
@@ -751,16 +723,16 @@
       }
 
       updateCartUI();
-      showToast(`Agregaste: ${product.name}`);
+      showToast(`Added: ${product.name}`);
     }
 
-    // Acción rápida del Hero
+    // Hero quick add action
     function quickAddHero() {
-      addItemToCart('hero-orden');
+      addItemToCart('sig-gringas');
       openCart();
     }
 
-    // Cambiar cantidad en el carrito
+    // Adjust item quantity inside Cart
     function changeQuantity(itemId, delta) {
       const index = cart.findIndex(c => c.id === itemId);
       if (index === -1) return;
@@ -772,14 +744,14 @@
       updateCartUI();
     }
 
-    // Actualizar interfaz del carrito
+    // Update Cart Drawer UI
     function updateCartUI() {
       const totalItems = cart.reduce((acc, item) => acc + item.quantity, 0);
       const totalAmount = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
 
       cartBadge.textContent = totalItems;
-      cartSubtotal.textContent = `$${totalAmount} MXN`;
-      cartTotal.textContent = `$${totalAmount} MXN`;
+      cartSubtotal.textContent = formatUSD(totalAmount);
+      cartTotal.textContent = formatUSD(totalAmount);
 
       if (cart.length === 0) {
         checkoutBtn.disabled = true;
@@ -788,10 +760,10 @@
             <div class="w-20 h-20 rounded-full bg-crema flex items-center justify-center text-4xl mb-4">
               🌮
             </div>
-            <h4 class="font-display text-xl text-carbon">Tu carrito está vacío</h4>
-            <p class="text-gray-500 text-sm mt-1 max-w-xs">¡No te quedes con el antojo! Explora el menú y agrega tus tacos favoritos.</p>
+            <h4 class="font-display text-xl text-carbon">Your cart is empty</h4>
+            <p class="text-gray-500 text-sm mt-1 max-w-xs">Don't stay hungry! Browse our menu and add your favorite tacos, gringas, or tortas.</p>
             <button onclick="closeCart()" class="mt-6 px-5 py-2.5 rounded-xl bg-pastor text-white text-sm font-semibold hover:bg-chile transition-colors">
-              Ir al Menú
+              Browse Menu
             </button>
           </div>
         `;
@@ -803,15 +775,15 @@
         <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-crema border border-orange-100">
           <div class="flex-1 min-w-0">
             <h4 class="font-bold text-sm text-carbon truncate">${item.name}</h4>
-            <span class="text-xs font-semibold text-pastor">$${item.price * item.quantity} MXN</span>
+            <span class="text-xs font-semibold text-pastor">${formatUSD(item.price * item.quantity)}</span>
           </div>
           
           <div class="flex items-center gap-2 bg-white rounded-xl border border-gray-200 p-1">
-            <button onclick="changeQuantity('${item.id}', -1)" aria-label="Disminuir cantidad" class="w-7 h-7 rounded-lg hover:bg-gray-100 flex items-center justify-center font-bold text-gray-700">
+            <button onclick="changeQuantity('${item.id}', -1)" aria-label="Decrease quantity" class="w-7 h-7 rounded-lg hover:bg-gray-100 flex items-center justify-center font-bold text-gray-700">
               -
             </button>
             <span class="w-6 text-center text-sm font-bold">${item.quantity}</span>
-            <button onclick="changeQuantity('${item.id}', 1)" aria-label="Aumentar cantidad" class="w-7 h-7 rounded-lg hover:bg-gray-100 flex items-center justify-center font-bold text-gray-700">
+            <button onclick="changeQuantity('${item.id}', 1)" aria-label="Increase quantity" class="w-7 h-7 rounded-lg hover:bg-gray-100 flex items-center justify-center font-bold text-gray-700">
               +
             </button>
           </div>
@@ -819,7 +791,7 @@
       `).join('');
     }
 
-    // Abrir y cerrar Drawer del Carrito
+    // Open & Close Cart Drawer
     function openCart() {
       cartDrawer.classList.remove('hidden');
       document.body.style.overflow = 'hidden';
@@ -830,21 +802,21 @@
       document.body.style.overflow = '';
     }
 
-    // Simular envío de pedido
+    // Order Confirmation Checkout
     function handleCheckout() {
       if (cart.length === 0) return;
 
-      const customerName = customerNameInput.value.trim() || 'Amigo Taquero';
+      const customerName = customerNameInput.value.trim() || 'Taco Lover';
       const selectedSalsa = salsaSelect.value;
       const totalAmount = cart.reduce((acc, item) => acc + (item.price * item.quantity), 0);
 
       document.getElementById('modal-customer-name').textContent = customerName;
-      document.getElementById('modal-total').textContent = `$${totalAmount} MXN`;
+      document.getElementById('modal-total').textContent = formatUSD(totalAmount);
 
       const itemsHtml = cart.map(item => `
         <div class="flex justify-between">
           <span>${item.quantity}x ${item.name}</span>
-          <span class="font-semibold">$${item.price * item.quantity}</span>
+          <span class="font-semibold">${formatUSD(item.price * item.quantity)}</span>
         </div>
       `).join('');
 
@@ -853,11 +825,11 @@
           ${itemsHtml}
         </div>
         <div class="pt-1 text-xs text-gray-700">
-          <strong>Salsa elegida:</strong> ${selectedSalsa}
+          <strong>Selected salsa:</strong> ${selectedSalsa}
         </div>
       `;
 
-      // Vaciar carrito y mostrar modal
+      // Reset cart and show modal
       cart = [];
       updateCartUI();
       closeCart();
@@ -866,7 +838,7 @@
       orderModal.classList.add('flex');
     }
 
-    // Eventos de filtros
+    // Category Filter Buttons
     filterBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         filterBtns.forEach(b => {
@@ -881,7 +853,7 @@
       });
     });
 
-    // Event Listeners generales
+    // Event Listeners
     openCartBtn.addEventListener('click', openCart);
     closeCartBtn.addEventListener('click', closeCart);
     cartBackdrop.addEventListener('click', closeCart);
@@ -892,7 +864,7 @@
       orderModal.classList.remove('flex');
     });
 
-    // Menú móvil
+    // Mobile Navigation Toggle
     mobileMenuBtn.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
     });
@@ -903,7 +875,7 @@
       });
     });
 
-    // Inicializar vista
+    // Initial render
     renderMenu();
     updateCartUI();
   </script>
